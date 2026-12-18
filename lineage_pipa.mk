@@ -14,6 +14,16 @@ $(call inherit-product, vendor/lineage/config/common_full_tablet_wifionly.mk)
 # Inherit from pipa device
 $(call inherit-product, device/xiaomi/pipa/device.mk)
 
+# Inherit keys
+$(call inherit-product, vendor/lineage-priv/keys/keys.mk)
+
+# Axion Flags
+TARGET_DISABLE_EPPE := true
+AXION_CAMERA_REAR_INFO := 13
+AXION_CAMERA_FRONT_INFO := 8
+AXION_PROCESSOR := Snapdragon_870
+AXION_MAINTAINER := NumaanMushtaq
+
 PRODUCT_NAME := lineage_pipa
 PRODUCT_DEVICE := pipa
 PRODUCT_MANUFACTURER := Xiaomi
